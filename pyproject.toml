@@ -10,10 +10,10 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = "BSD-3-Clause"
 license-files = ["LICENSE.txt"]
-authors = [
+authors = [ 
+    { name = "Jam Sadiq", email = "jamlucky.qau@gmail.com" },
     { name = "Valeria Monserrat Aceituno Salinas" },
-    { name = "Jam Sadiq", email = "jsadiq@sissa.it" },
-    { name = "I Wayan Aditya Swardiana" },
+    { name = "Aditya Swardiana" }
 ]
 keywords = ["n-body", "gravity", "simulation", "orbits", "animation"]
 classifiers = [

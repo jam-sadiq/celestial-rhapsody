@@ -11,8 +11,8 @@ from celestial_rhapsody import __version__  # noqa: E402
 
 # -- Project information -----------------------------------------------------
 project = "Celestial Rhapsody"
-copyright = "2023, ACEITUNO SALINAS Valeria Monserrat, SADIQ Jam, SWARDIANA I Wayan Aditya"
-author = "ACEITUNO SALINAS Valeria Monserrat, SADIQ Jam, SWARDIANA I Wayan Aditya"
+copyright = "2026, Jam Sadiq"
+author = "Jam Sadiq"
 version = release = __version__
 
 # -- General configuration ---------------------------------------------------

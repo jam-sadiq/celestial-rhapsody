@@ -4,7 +4,7 @@ A multi-body gravitational simulation, configured entirely through an input
 file. You give it initial masses, positions and velocities, and it gives you an
 animation of the orbits.
 
-![Three-body orbit](docs/source/_static/three_body.gif)
+![Three-body orbit](https://raw.githubusercontent.com/jam-sadiq/celestial-rhapsody/main/docs/source/_static/three_body.gif)
 
 ## Install
 
@@ -71,4 +71,4 @@ Jam Sadiq, in collaboration with  Valeria Monserrat Aceituno Salinas, and Aditya
 
 ## License
 
-BSD 3-Clause. See [LICENSE.txt](LICENSE.txt).
+BSD 3-Clause. See [LICENSE.txt](https://github.com/jam-sadiq/celestial-rhapsody/blob/main/LICENSE.txt).
