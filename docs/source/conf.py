@@ -1,27 +1,35 @@
 # Configuration file for the Sphinx documentation builder.
-#
-# For the full list of built-in configuration values, see the documentation:
 # https://www.sphinx-doc.org/en/master/usage/configuration.html
 
-# -- Project information -----------------------------------------------------
-# https://www.sphinx-doc.org/en/master/usage/configuration.html#project-information
+import os
+import sys
 
-project = 'Celestial Rhapsody'
-copyright = '2023, ACEITUNO SALINAS Valeria Monserrat, SADIQ Jam, SWARDIANA I Wayan Aditya'
-author = 'ACEITUNO SALINAS Valeria Monserrat, SADIQ Jam, SWARDIANA I Wayan Aditya'
+# Let autodoc import the package without installing it.
+sys.path.insert(0, os.path.abspath("../../src"))
+
+from celestial_rhapsody import __version__  # noqa: E402
+
+# -- Project information -----------------------------------------------------
+project = "Celestial Rhapsody"
+copyright = "2023, ACEITUNO SALINAS Valeria Monserrat, SADIQ Jam, SWARDIANA I Wayan Aditya"
+author = "ACEITUNO SALINAS Valeria Monserrat, SADIQ Jam, SWARDIANA I Wayan Aditya"
+version = release = __version__
 
 # -- General configuration ---------------------------------------------------
-# https://www.sphinx-doc.org/en/master/usage/configuration.html#general-configuration
+extensions = [
+    "sphinx.ext.autodoc",    # pull documentation from docstrings
+    "sphinx.ext.napoleon",   # understand Google-style "Args:/Returns:" docstrings
+    "sphinx.ext.viewcode",   # add [source] links
+    "sphinx.ext.mathjax",    # render equations
+]
+autodoc_member_order = "bysource"
+autodoc_typehints = "description"
+napoleon_google_docstring = True
 
-extensions = []
-
-templates_path = ['_templates']
+templates_path = ["_templates"]
 exclude_patterns = []
 
-
-
 # -- Options for HTML output -------------------------------------------------
-# https://www.sphinx-doc.org/en/master/usage/configuration.html#options-for-html-output
-
-html_theme = 'alabaster'
-html_static_path = ['_static']
+html_theme = "furo"
+html_title = f"Celestial Rhapsody {release}"
+html_static_path = ["_static"]

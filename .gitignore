@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.venv/
+build/
+dist/
+docs/build/
+.pytest_cache/
+*.gif
+*.mp4
+!docs/source/_static/*.gif
