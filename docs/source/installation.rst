@@ -1,7 +1,7 @@
 Installation
 ============
 
-You need **Python 3.9 or newer**. Check with:
+You need **Python 3.10 or newer**. Check with:
 
 .. code-block:: bash
 
