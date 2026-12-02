@@ -4,16 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "celestial-rhapsody"
-version = "0.1.0"
+version = "0.1.1"
 description = "Configurable N-body gravitational simulation: input file in, animation out."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "BSD-3-Clause"
 license-files = ["LICENSE.txt"]
-authors = [ 
+authors = [
     { name = "Jam Sadiq", email = "jamlucky.qau@gmail.com" },
-    { name = "Valeria Monserrat Aceituno Salinas" },
-    { name = "Aditya Swardiana" }
 ]
 keywords = ["n-body", "gravity", "simulation", "orbits", "animation"]
 classifiers = [

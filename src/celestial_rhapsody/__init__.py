@@ -9,7 +9,7 @@ Quick use from Python::
     animate(trajectory, "figure_eight.gif")
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 from .config import System, load_system, read_config, system_from_dict  # noqa: E402
 from .solvers import Trajectory, accelerations, simulate, total_energy  # noqa: E402
